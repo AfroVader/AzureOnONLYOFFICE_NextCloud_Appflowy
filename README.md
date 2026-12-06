@@ -1,0 +1,2 @@
+# AzureOnONLYOFFICE_NextCloud_Appflowy
+Azure上にツールを構築する際の手順
